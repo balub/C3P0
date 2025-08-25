@@ -7720,7 +7720,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_THT:SW_PUSH_E-Switch_FS5700DP_DPDT"
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm"
 			(at 91.44 44.45 0)
 			(effects
 				(font
